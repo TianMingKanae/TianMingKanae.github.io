@@ -68,6 +68,10 @@
       <h2 class="section__title">News</h2>
       <ul class="news-list">
         <li class="news-item">
+          <span class="news-item__date">Dec 2026</span>
+          <span>Submitted <strong>Modeling and Suppressing Third-Order Intermodulation in Passive Varactor-Loaded Reconfigurable Intelligent Surfaces</strong> to IEEE Transactions on Communications.</span>
+        </li>
+        <li class="news-item">
           <span class="news-item__date">Nov 2026</span>
           <span>Released preprint and reference implementation for <a href="ble-cs-gap-varpro/"><strong>DC-ANM-VarPro</strong></a> on Bluetooth Channel Sounding ranging across 20,055 commercial nRF54L15 hardware procedures.</span>
         </li>
@@ -76,6 +80,43 @@
 
     <section id="research" class="section">
       <h2 class="section__title">Research &amp; Preprints</h2>
+
+      <article class="pub-card">
+        <a class="pub-card__thumb" href="assets/papers/varactor-ris-imd3-2026.pdf" aria-label="Open the varactor RIS IMD3 preprint">
+          <img src="assets/figs/varactor_graphical_abstract.png" alt="Graphical abstract: varactor nonlinearity in a passive RIS cell, and the bias controller that suppresses third-order intermodulation">
+        </a>
+        <div>
+          <span class="pub-card__venue">Preprint · Submitted to IEEE TCOM · Dec. 2026</span>
+          <h3 class="pub-card__title">
+            <a href="assets/papers/varactor-ris-imd3-2026.pdf" target="_blank" rel="noopener">Modeling and Suppressing Third-Order Intermodulation in Passive Varactor-Loaded Reconfigurable Intelligent Surfaces</a>
+          </h3>
+          <p class="pub-card__authors"><strong>Yu-Han Chen</strong></p>
+          <p class="pub-card__summary">
+            Derives a closed-form Volterra third-order intermodulation (IMD3) reflection kernel for passive varactor-loaded RIS cells, validated against a two-dimensional harmonic-balance model, and uses it to design reverse-safe bias control. With an adjacent-channel blocker, a fixed-budget harmonic-balance lookup-table heuristic gains +9.86&nbsp;dB blocker SINDR over amplitude-aware safe control at the nominal cell (+7.2/+2.5&nbsp;dB under 2%/5% component spread) and suppresses victim IMD3 by +13.4/+8.4&nbsp;dB under spread. The self-IMD3 gain is small (+1.20&nbsp;dB, below 0.5&nbsp;dB under spread). All results are simulation-based.
+          </p>
+          <p class="ieee-notice ieee-notice--compact">
+            This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
+          </p>
+          <div class="links-row">
+            <a class="btn btn--sm btn--primary" href="assets/papers/varactor-ris-imd3-2026.pdf" target="_blank" rel="noopener">PDF</a>
+            <button class="btn btn--sm" type="button" onclick="toggleBib('bib-varactor')">BibTeX</button>
+          </div>
+          <div id="bib-varactor" class="bibtex-box" hidden>
+            <div class="bibtex-box__head">
+              <span>BibTeX</span>
+              <button class="btn btn--sm" type="button" onclick="copyBib('bib-varactor-text', this)">Copy</button>
+            </div>
+            <pre id="bib-varactor-text">@misc{chen2026varactor,
+  author       = {Yu-Han Chen},
+  title        = {Modeling and Suppressing Third-Order Intermodulation in Passive Varactor-Loaded Reconfigurable Intelligent Surfaces},
+  year         = {2026},
+  month        = {Dec.},
+  howpublished = {Preprint},
+  url          = {https://tianmingkanae.github.io/assets/papers/varactor-ris-imd3-2026.pdf}
+}</pre>
+          </div>
+        </div>
+      </article>
 
       <article class="pub-card">
         <a class="pub-card__thumb" href="ble-cs-gap-varpro/" aria-label="View DC-ANM-VarPro project page">
@@ -120,7 +161,7 @@
 
     <footer class="footer">
       <span>&copy; 2026 Yu-Han Chen</span>
-      <span>Last updated November 30, 2026</span>
+      <span>Last updated December 1, 2026</span>
     </footer>
   </main>
 

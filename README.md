@@ -8,6 +8,7 @@ Static personal academic website and preprint project pages hosted via GitHub Pa
 - `assets/style.css` — Shared editorial stylesheet
 - `assets/figs/` — Paper architecture and experimental figures (240 DPI PNG)
 - `assets/papers/ble-cs-gap-varpro-2026.pdf` — 8-page paper preprint PDF
+- `assets/papers/varactor-ris-imd3-2026.pdf` — submitted manuscript (IEEE TCOM)
 
 ## Publishing to GitHub Pages
 1. Create an empty public repository named **`TianMingKanae.github.io`** under your GitHub account (`TianMingKanae`).
