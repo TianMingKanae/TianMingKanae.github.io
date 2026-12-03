@@ -18,9 +18,7 @@
       <nav class="topbar__nav" aria-label="Main navigation">
         <a href="#interests">Research Areas</a>
         <a href="#news">News</a>
-        <a href="#research">Preprints</a>
-        <a href="ble-cs-gap-varpro/">BLE CS Project</a>
-        <a href="ris-varactor-imd3/">Varactor RIS</a>
+        <a href="#research">Research</a>
         <a href="https://github.com/TianMingKanae" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
@@ -70,94 +68,37 @@
       <ul class="news-list">
         <li class="news-item">
           <span class="news-item__date">Dec 2026</span>
-          <span>Submitted <a href="ris-varactor-imd3/"><strong>Modeling and Suppressing Third-Order Intermodulation in Passive Varactor-Loaded Reconfigurable Intelligent Surfaces</strong></a> to IEEE Transactions on Communications; code and raw results are public.</span>
+          <span>Submitted a journal paper on nonlinear distortion in reconfigurable intelligent surfaces.</span>
         </li>
         <li class="news-item">
           <span class="news-item__date">Nov 2026</span>
-          <span>Released preprint and reference implementation for <a href="ble-cs-gap-varpro/"><strong>DC-ANM-VarPro</strong></a> on Bluetooth Channel Sounding ranging across 20,055 commercial nRF54L15 hardware procedures.</span>
+          <span>Submitted a journal paper on Bluetooth Channel Sounding ranging.</span>
         </li>
       </ul>
     </section>
 
     <section id="research" class="section">
-      <h2 class="section__title">Research &amp; Preprints</h2>
+      <h2 class="section__title">Submitted Papers</h2>
 
-      <article class="pub-card">
-        <a class="pub-card__thumb" href="ris-varactor-imd3/" aria-label="View varactor RIS IMD3 project page">
-          <img src="assets/figs/varactor_graphical_abstract.png" alt="Graphical abstract: varactor nonlinearity in a passive RIS cell, and the bias controller that suppresses third-order intermodulation">
-        </a>
+      <article class="pub-card pub-card--text">
         <div>
-          <span class="pub-card__venue">Preprint · Submitted to IEEE TCOM · Dec. 2026</span>
-          <h3 class="pub-card__title">
-            <a href="ris-varactor-imd3/">Modeling and Suppressing Third-Order Intermodulation in Passive Varactor-Loaded Reconfigurable Intelligent Surfaces</a>
-          </h3>
+          <span class="pub-card__venue">Under review · IEEE Transactions on Communications · Independent project</span>
+          <h3 class="pub-card__title">Modeling and Suppressing Third-Order Intermodulation in Passive Varactor-Loaded Reconfigurable Intelligent Surfaces</h3>
           <p class="pub-card__authors"><strong>Yu-Han Chen</strong></p>
           <p class="pub-card__summary">
-            Derives a closed-form Volterra third-order intermodulation (IMD3) reflection kernel for passive varactor-loaded RIS cells, validated against a two-dimensional harmonic-balance model, and uses it to design reverse-safe bias control. With an adjacent-channel blocker, a fixed-budget harmonic-balance lookup-table heuristic gains +9.86&nbsp;dB blocker SINDR over amplitude-aware safe control at the nominal cell (+7.2/+2.5&nbsp;dB under 2%/5% component spread) and suppresses victim IMD3 by +13.4/+8.4&nbsp;dB under spread. The self-IMD3 gain is small (+1.20&nbsp;dB, below 0.5&nbsp;dB under spread). All results are simulation-based.
+            Models the intermodulation distortion that varactor nonlinearity creates in passive RIS cells, and designs a bias control that suppresses it. Simulation study.
           </p>
-          <p class="ieee-notice ieee-notice--compact">
-            This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
-          </p>
-          <div class="links-row">
-            <a class="btn btn--sm btn--primary" href="ris-varactor-imd3/">Project Page</a>
-            <a class="btn btn--sm" href="assets/papers/varactor-ris-imd3-2026.pdf" target="_blank" rel="noopener">PDF</a>
-            <a class="btn btn--sm" href="https://github.com/TianMingKanae/ris-varactor-imd3" target="_blank" rel="noopener">Code</a>
-            <button class="btn btn--sm" type="button" onclick="toggleBib('bib-varactor')">BibTeX</button>
-          </div>
-          <div id="bib-varactor" class="bibtex-box" hidden>
-            <div class="bibtex-box__head">
-              <span>BibTeX</span>
-              <button class="btn btn--sm" type="button" onclick="copyBib('bib-varactor-text', this)">Copy</button>
-            </div>
-            <pre id="bib-varactor-text">@misc{chen2026varactor,
-  author       = {Yu-Han Chen},
-  title        = {Modeling and Suppressing Third-Order Intermodulation in Passive Varactor-Loaded Reconfigurable Intelligent Surfaces},
-  year         = {2026},
-  month        = {Dec.},
-  howpublished = {Preprint},
-  url          = {https://tianmingkanae.github.io/ris-varactor-imd3/}
-}</pre>
-          </div>
         </div>
       </article>
 
-      <article class="pub-card">
-        <a class="pub-card__thumb" href="ble-cs-gap-varpro/" aria-label="View DC-ANM-VarPro project page">
-          <img src="assets/figs/fig1_pipeline.png" alt="DC-ANM-VarPro and gated (-G) architecture diagram">
-        </a>
+      <article class="pub-card pub-card--text">
         <div>
-          <span class="pub-card__venue">Preprint · Submitted to IEEE IoT-J · Nov. 2026 · Independent project</span>
-          <h3 class="pub-card__title">
-            <a href="ble-cs-gap-varpro/">Gap-Constrained Two-Way Variable Projection for Bluetooth Channel Sounding Ranging under Wi-Fi Erasures and Multipath</a>
-          </h3>
+          <span class="pub-card__venue">Under review · IEEE Internet of Things Journal · Independent project</span>
+          <h3 class="pub-card__title">Gap-Constrained Two-Way Variable Projection for Bluetooth Channel Sounding Ranging under Wi-Fi Erasures and Multipath</h3>
           <p class="pub-card__authors"><strong>Yu-Han Chen</strong></p>
           <p class="pub-card__summary">
-            Combines real-part lag-coherence drift compensation, gap-triggered MMV-ANM seeding, closed-form ridge Variable Projection, and exact radial-simplex minimum separation (10&nbsp;ns) with a zero-refit leading-edge gate (-G). Cuts indoor LOS MAE by 32.5% (0.327&nbsp;m vs.&nbsp;0.484&nbsp;m), reduces Wi-Fi erasure MAE by 4.1&times; (0.340&nbsp;m vs.&nbsp;1.387&nbsp;m), maintains 0.105&nbsp;m outdoor MAE through 72.3&nbsp;m, and validates across 15,915 additional commercial nRF54L15 hardware repetitions.
+            A ranging method for Bluetooth Channel Sounding that stays accurate under Wi-Fi interference, oscillator drift, and multipath, evaluated on commercial hardware.
           </p>
-          <p class="ieee-notice ieee-notice--compact">
-            This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
-          </p>
-          <div class="links-row">
-            <a class="btn btn--sm btn--primary" href="ble-cs-gap-varpro/">Project Page</a>
-            <a class="btn btn--sm" href="assets/papers/ble-cs-gap-varpro-2026.pdf" target="_blank" rel="noopener">PDF</a>
-            <a class="btn btn--sm" href="https://github.com/TianMingKanae/ble-cs-gap-varpro" target="_blank" rel="noopener">Code</a>
-            <a class="btn btn--sm" href="https://doi.org/10.5281/zenodo.17347695" target="_blank" rel="noopener">Dataset (Zenodo)</a>
-            <button class="btn btn--sm" type="button" onclick="toggleBib('bib-ble-cs')">BibTeX</button>
-          </div>
-          <div id="bib-ble-cs" class="bibtex-box" hidden>
-            <div class="bibtex-box__head">
-              <span>BibTeX</span>
-              <button class="btn btn--sm" type="button" onclick="copyBib('bib-ble-cs-text', this)">Copy</button>
-            </div>
-            <pre id="bib-ble-cs-text">@misc{chen2026blecs,
-  author       = {Yu-Han Chen},
-  title        = {Gap-Constrained Two-Way Variable Projection for Bluetooth Channel Sounding Ranging under Wi-Fi Erasures and Multipath},
-  year         = {2026},
-  month        = {Nov.},
-  howpublished = {Preprint},
-  url          = {https://tianmingkanae.github.io/ble-cs-gap-varpro/}
-}</pre>
-          </div>
         </div>
       </article>
     </section>
@@ -168,19 +109,5 @@
     </footer>
   </main>
 
-  <script>
-    function toggleBib(id) {
-      var el = document.getElementById(id);
-      if (el) el.hidden = !el.hidden;
-    }
-    function copyBib(preId, btn) {
-      var text = document.getElementById(preId).innerText;
-      navigator.clipboard.writeText(text).then(function () {
-        var old = btn.innerText;
-        btn.innerText = "Copied!";
-        setTimeout(function () { btn.innerText = old; }, 1600);
-      });
-    }
-  </script>
 </body>
 </html>

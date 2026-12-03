@@ -286,6 +286,14 @@ a:hover {
   align-items: start;
 }
 
+.pub-card--text {
+  grid-template-columns: 1fr;
+}
+
+.pub-card + .pub-card {
+  margin-top: 1rem;
+}
+
 .pub-card__thumb {
   display: block;
   border: 1px solid var(--border);
