@@ -140,6 +140,17 @@ a:hover {
   user-select: none;
 }
 
+.avatar {
+  display: block;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: var(--shadow-md);
+  border: 3px solid #ffffff;
+  flex-shrink: 0;
+}
+
 .profile__name {
   margin: 0 0 0.25rem;
   font-family: var(--font-serif);
@@ -652,6 +663,10 @@ a:hover {
     width: 72px;
     height: 72px;
     font-size: 1.65rem;
+  }
+  .avatar {
+    width: 112px;
+    height: 112px;
   }
   .profile__name {
     font-size: 1.95rem;
